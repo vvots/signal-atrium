@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
